@@ -1,11 +1,21 @@
-# ai-resume-tailor-
-Open-source AI toolkit for generating job-tailored, evidence-grounded resumes from your career experience and a job description.
+# AI Resume Tailor
 
-================
+Open-source AI toolkit for generating job-tailored,
+evidence-grounded resumes from your career experience
+and a job description.
 
-Open-source, privacy-first AI job application toolkit.
+## Why?
 
-Paste a job URL.
-Get a tailored, evidence-grounded resume.
+## How It Works
 
-[Demo] [Documentation] [Roadmap]
+## Architecture
+
+## Features
+
+## Quick Start
+
+## Roadmap
+
+## Contributing
+
+## License
